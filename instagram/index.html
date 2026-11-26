@@ -53,6 +53,14 @@ p, li, summary { text-wrap: pretty; }
 /* Mac vê os selos; celular vê "enviar para o Mac" */
 html:not(.is-mac) .only-mac, html:not(.is-mobile) .only-mobile { display: none !important; }
 
+/* Drone Briefing (iPhone) */
+.iphone-card { display: grid; grid-template-columns: auto 1fr; gap: 1.25rem; align-items: start; padding: 1.5rem; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--orange); }
+.iphone-card > img { width: 72px; height: 72px; border-radius: 16px; }
+.iphone-card h2 { font-size: clamp(1.45rem, 4.8vw, 1.9rem); margin-top: .25rem; }
+.iphone-card p:not(.moment) { margin: 0; color: var(--text-2); max-width: 38rem; }
+.iphone-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 1.75rem; margin-top: 1.25rem; }
+.more-link { color: var(--soft); font-size: .95rem; }
+@media (max-width: 560px) { .iphone-card { grid-template-columns: 1fr; } }
 /* Herói */
 .hero { background: var(--deep); color: #FFFFFF; padding: max(20px, env(safe-area-inset-top, 0px)) 0 2.75rem; overflow: hidden; position: relative; }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .25rem 0 2rem; }
@@ -190,7 +198,7 @@ footer a { color: var(--text); }
 
         <!-- No Mac: baixar direto -->
         <div class="mac-row only-mac flexy" id="cta-mac">
-          <a class="store-badge" href="https://apps.apple.com/app/flightframe-studio/id6822035026" data-app="flightframe" data-cta="app_store"><img src="/mac-app-store-badge.svg" alt="Baixar o FlightFrame Studio na Mac App Store" height="52"></a>
+          <a class="store-badge" href="https://apps.apple.com/app/flightframe-studio/id6822035026?mt=12" data-app="flightframe" data-cta="app_store"><img src="/mac-app-store-badge.svg" alt="Baixar o FlightFrame Studio na Mac App Store" width="203" height="52"></a>
           <a class="btn btn-light" href="#apps">Ver os 3 apps</a>
         </div>
 
@@ -242,7 +250,7 @@ footer a { color: var(--text); }
             <li>Separa voos, corrige a hora do drone e abre no Lightroom.</li>
           </ul>
           <p class="price"><b>Grátis</b>. Pro por R$ 149,90, compra única. Requer macOS 15.</p>
-          <a class="store-badge only-mac" href="https://apps.apple.com/app/flightframe-studio/id6822035026" data-app="flightframe" data-cta="app_store"><img src="/mac-app-store-badge.svg" alt="Baixar o FlightFrame Studio na Mac App Store" height="52" loading="lazy"></a>
+          <a class="store-badge only-mac" href="https://apps.apple.com/app/flightframe-studio/id6822035026?mt=12" data-app="flightframe" data-cta="app_store"><img src="/mac-app-store-badge.svg" alt="Baixar o FlightFrame Studio na Mac App Store" width="203" height="52" loading="lazy"></a>
           <button class="btn btn-primary only-mobile js-send" type="button" data-share="flightframe">Enviar o FlightFrame para o Mac</button>
         </article>
 
@@ -255,7 +263,7 @@ footer a { color: var(--text); }
             <li>Mantém RAW, JPG e XMP juntos. Desfaz tudo em um clique.</li>
           </ul>
           <p class="price"><b>Análise grátis</b>. Pro por R$ 89,90, compra única. Requer macOS 13.</p>
-          <a class="store-badge only-mac" href="https://apps.apple.com/app/id6821982992?mt=12" data-app="acervo_organizer" data-cta="app_store"><img src="/mac-app-store-badge.svg" alt="Baixar o Acervo Organizer na Mac App Store" height="52" loading="lazy"></a>
+          <a class="store-badge only-mac" href="https://apps.apple.com/app/id6821982992?mt=12" data-app="acervo_organizer" data-cta="app_store"><img src="/mac-app-store-badge.svg" alt="Baixar o Acervo Organizer na Mac App Store" width="203" height="52" loading="lazy"></a>
           <button class="btn btn-primary only-mobile js-send" type="button" data-share="acervo">Enviar o Acervo para o Mac</button>
         </article>
 
@@ -268,10 +276,27 @@ footer a { color: var(--text); }
             <li>Só lê: nunca altera, move ou apaga nada.</li>
           </ul>
           <p class="price"><b>Grátis para baixar</b>. Planos Pro e Studio dentro do app. Requer macOS 14.</p>
-          <a class="store-badge only-mac" href="https://apps.apple.com/app/id6824487886?mt=12" data-app="photo_backup_guardian" data-cta="app_store"><img src="/mac-app-store-badge.svg" alt="Baixar o Photo Backup Guardian na Mac App Store" height="52" loading="lazy"></a>
+          <a class="store-badge only-mac" href="https://apps.apple.com/app/id6824487886?mt=12" data-app="photo_backup_guardian" data-cta="app_store"><img src="/mac-app-store-badge.svg" alt="Baixar o Photo Backup Guardian na Mac App Store" width="203" height="52" loading="lazy"></a>
           <button class="btn btn-primary only-mobile js-send" type="button" data-share="guardian">Enviar o Guardian para o Mac</button>
         </article>
 
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="iphone">
+    <div class="wrap">
+      <div class="iphone-card">
+        <img src="https://dronebriefing.ravendronevideos.com.br/assets/icon-256.png" alt="" width="72" height="72" loading="lazy">
+        <div>
+          <p class="moment">Novo · no iPhone, antes do voo</p>
+          <h2 id="iphone">Vai voar? Pergunte antes ao Drone Briefing.</h2>
+          <p>Vento na altura do voo, zonas de aeroportos e helipontos do DECEA, chuva, Kp e as regras de 2026 num só veredito. Grátis no iPhone, iPad e Apple Watch, e dá para instalar agora mesmo.</p>
+          <div class="iphone-cta">
+            <a class="store-badge" href="https://apps.apple.com/app/id6838916058?mt=8" data-app="drone_briefing" data-cta="app_store"><img src="/app-store-badge.svg" alt="Baixar o Drone Briefing na App Store" width="156" height="52" loading="lazy"></a>
+            <a class="more-link" href="https://dronebriefing.ravendronevideos.com.br/instagram/" data-app="drone_briefing" data-cta="site">Conhecer o app</a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -343,7 +368,7 @@ footer a { color: var(--text); }
   <div class="wrap">
     <p style="margin:0">© 2026 Raven Drone Videos, Leo Nogueira. <a href="/">Conheça o site completo</a>.</p>
     <p class="legal" id="privacy-note">Medimos visitas e cliques de forma agregada com o Google Analytics, sem uso para publicidade. <button type="button" id="optout" class="linkish">Não quero ser medido</button></p>
-    <p class="legal">Apple, o logotipo da Apple, Mac e Mac App Store são marcas comerciais da Apple Inc., registradas nos EUA e em outros países. App Store é uma marca de serviço da Apple Inc., registrada nos EUA e em outros países.</p>
+    <p class="legal">Apple, o logotipo da Apple, Mac, iPhone, iPad, Apple Watch e Mac App Store são marcas comerciais da Apple Inc., registradas nos EUA e em outros países. App Store é uma marca de serviço da Apple Inc., registrada nos EUA e em outros países.</p>
   </div>
 </footer>
 
@@ -362,7 +387,7 @@ footer a { color: var(--text); }
 window.RAVEN_CONFIG = {
   ga4MeasurementId: "G-ND2227V1E5",   // GA4 (o mesmo da página anterior)
   metaPixelId: "",                     // Cole o ID do Meta Pixel (só números) para otimizar anúncios por conversão
-  appStoreProviderToken: ""            // Opcional: "pt" do App Store Connect > App Analytics > Campanhas
+  appStoreProviderToken: "129602558"   // "pt" do App Store Connect > App Analytics > Campanhas
 };
 
 (function () {
@@ -390,14 +415,14 @@ window.RAVEN_CONFIG = {
     var card = list.querySelector('[data-key="' + variant + '"]');
     if (card) { card.classList.add("featured"); list.insertBefore(card, list.firstChild); }
   }
-  var campaign = params.get("utm_campaign") || "instagram";
+  var campaign = params.get("utm_campaign") || "Instagram";
 
   /* ---- Links da App Store com token de campanha (se configurado) ---- */
-  if (C.appStoreProviderToken) {
-    document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function (a) {
-      var u = new URL(a.href); u.searchParams.set("pt", C.appStoreProviderToken); u.searchParams.set("ct", campaign.slice(0, 40)); a.href = u.toString();
-    });
+  function withCampaign(href) {
+    if (!C.appStoreProviderToken) return href;
+    var u = new URL(href); u.searchParams.set("pt", C.appStoreProviderToken); u.searchParams.set("ct", campaign.slice(0, 40)); return u.toString();
   }
+  document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function (a) { a.href = withCampaign(a.href); });
 
   /* ---- Métricas (LGPD) ----
      Google Analytics: medição de audiência por legítimo interesse, sem sinais de publicidade,
@@ -450,9 +475,9 @@ window.RAVEN_CONFIG = {
   /* ---- Enviar para o Mac: compartilhar > copiar > e-mail para si mesmo ---- */
   var TARGET = {
     page: location.origin + "/instagram/?utm_source=instagram&utm_medium=send_to_mac&utm_campaign=" + encodeURIComponent(campaign) + (variant ? "&app=" + variant : ""),
-    flightframe: "https://apps.apple.com/app/flightframe-studio/id6822035026",
-    acervo: "https://apps.apple.com/app/id6821982992?mt=12",
-    guardian: "https://apps.apple.com/app/id6824487886?mt=12"
+    flightframe: withCampaign("https://apps.apple.com/app/flightframe-studio/id6822035026?mt=12"),
+    acervo: withCampaign("https://apps.apple.com/app/id6821982992?mt=12"),
+    guardian: withCampaign("https://apps.apple.com/app/id6824487886?mt=12")
   };
   var toast = document.getElementById("toast"), tt;
   function say(t) { toast.textContent = t; toast.classList.add("show"); clearTimeout(tt); tt = setTimeout(function () { toast.classList.remove("show"); }, 4200); }
