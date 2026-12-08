@@ -53,7 +53,8 @@ p, li, summary { text-wrap: pretty; }
 /* Mac vê os selos; celular vê "enviar para o Mac" */
 html:not(.is-mac) .only-mac, html:not(.is-mobile) .only-mobile { display: none !important; }
 
-/* Drone Briefing (iPhone) */
+/* Drone Briefing (iPhone e Android) */
+.iphone-cta .stores { display: flex; flex-wrap: wrap; gap: 32px; }
 .iphone-card { display: grid; grid-template-columns: auto 1fr; gap: 1.25rem; align-items: start; padding: 1.5rem; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--orange); }
 .iphone-card > img { width: 72px; height: 72px; border-radius: 16px; }
 .iphone-card h2 { font-size: clamp(1.45rem, 4.8vw, 1.9rem); margin-top: .25rem; }
@@ -289,11 +290,14 @@ footer a { color: var(--text); }
       <div class="iphone-card">
         <img src="https://dronebriefing.ravendronevideos.com.br/assets/icon-256.png" alt="" width="72" height="72" loading="lazy">
         <div>
-          <p class="moment">Novo: versão 2.0 · no iPhone, antes do voo</p>
+          <p class="moment">Novo: agora também no Android · antes do voo</p>
           <h2 id="iphone">Vai voar? Pergunte antes ao Drone Briefing.</h2>
-          <p>Vento na altura do voo, zonas de aeroportos e helipontos do DECEA, NOTAM, chuva, Kp e as regras de 2026 num só veredito, até onde não há sinal. Grátis no iPhone, iPad e Apple Watch, e dá para instalar agora mesmo.</p>
+          <p>Vento na altura do voo, zonas de aeroportos e helipontos do DECEA, NOTAM, chuva, Kp e as regras de 2026 num só veredito, até onde não há sinal. Grátis no iPhone, iPad, Apple Watch e Android, e dá para instalar agora mesmo.</p>
           <div class="iphone-cta">
-            <a class="store-badge" href="https://apps.apple.com/app/id6838916058?mt=8" data-app="drone_briefing" data-cta="app_store"><img src="/app-store-badge.svg" alt="Baixar o Drone Briefing na App Store" width="156" height="52" loading="lazy"></a>
+            <span class="stores">
+              <a class="store-badge" href="https://apps.apple.com/app/id6838916058?mt=8" data-app="drone_briefing" data-cta="app_store"><img src="/app-store-badge.svg" alt="Baixar o Drone Briefing na App Store" width="156" height="52" loading="lazy"></a>
+              <a class="store-badge" href="https://play.google.com/store/apps/details?id=br.com.ravendronevideos.dronebriefing&amp;pcampaignid=web_share" data-app="drone_briefing" data-cta="google_play"><img src="/google-play-badge.png" alt="Baixar o Drone Briefing no Google Play" width="175" height="52" loading="lazy"></a>
+            </span>
             <a class="more-link" href="https://dronebriefing.ravendronevideos.com.br/instagram/" data-app="drone_briefing" data-cta="site">Conhecer o app</a>
           </div>
         </div>
@@ -368,7 +372,7 @@ footer a { color: var(--text); }
   <div class="wrap">
     <p style="margin:0">© 2026 Raven Drone Videos, Leo Nogueira. <a href="/">Conheça o site completo</a>.</p>
     <p class="legal" id="privacy-note">Medimos visitas e cliques de forma agregada com o Google Analytics, sem uso para publicidade. <button type="button" id="optout" class="linkish">Não quero ser medido</button></p>
-    <p class="legal">Apple, o logotipo da Apple, Mac, iPhone, iPad, Apple Watch e Mac App Store são marcas comerciais da Apple Inc., registradas nos EUA e em outros países. App Store é uma marca de serviço da Apple Inc., registrada nos EUA e em outros países.</p>
+    <p class="legal">Apple, o logotipo da Apple, Mac, iPhone, iPad, Apple Watch e Mac App Store são marcas comerciais da Apple Inc., registradas nos EUA e em outros países. App Store é uma marca de serviço da Apple Inc., registrada nos EUA e em outros países. Google Play e o logotipo do Google Play são marcas da Google LLC.</p>
   </div>
 </footer>
 
